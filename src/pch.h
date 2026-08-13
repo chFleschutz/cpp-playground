@@ -7,7 +7,11 @@
 #include <cassert>
 #include <chrono>
 #include <cmath>
+#include <concepts>
 #include <condition_variable>
+#include <cstdint>
+#include <cstdio>
+#include <deque>
 #include <filesystem>
 #include <fstream>
 #include <functional>
@@ -26,6 +30,7 @@
 #include <sstream>
 #include <stdexcept>
 #include <string>
+#include <string_view>
 #include <thread>
 #include <type_traits>
 #include <typeindex>
